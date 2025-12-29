@@ -1,0 +1,1578 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evilcyt - Information</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #00D4FF;
+            --secondary: #0099CC;
+            --accent: #66E5FF;
+            --dark: #0A0A0A;
+            --darker: #050505;
+            --light: #FFFFFF;
+            --gray: #888888;
+            --gradient-primary: linear-gradient(135deg, #00D4FF 0%, #0099CC 100%);
+            --gradient-secondary: linear-gradient(135deg, #66E5FF 0%, #00D4FF 100%);
+            --gradient-accent: linear-gradient(135deg, #00D4FF 20%, #66E5FF 80%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #0A0A0A 0%, #1A1A2E 50%, #16213E 100%);
+            color: var(--light);
+            overflow-x: hidden;
+            min-height: 100vh;
+            padding-bottom: 80px;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 clamp(1rem, 4vw, 2rem);
+        }
+
+        /* Updated navigation to match reference exactly */
+        .navbar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(0, 212, 255, 0.2);
+            z-index: 1000;
+            padding: 0.5rem 0;
+        }
+
+        .nav-container {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: var(--gray);
+            font-size: clamp(0.7rem, 2vw, 0.8rem);
+            font-weight: 500;
+            transition: all 0.3s ease;
+            padding: 0.5rem;
+            border-radius: 8px;
+            min-width: 60px;
+        }
+
+        .nav-link i {
+            font-size: clamp(1.2rem, 3vw, 1.4rem);
+            margin-bottom: 0.2rem;
+        }
+
+        .nav-link.active,
+        .nav-link:hover {
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        /* Updated hero section to match reference exactly */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .profile-image-container {
+            position: relative;
+            margin: 0 auto 2rem;
+            width: clamp(150px, 25vw, 200px);
+            height: clamp(150px, 25vw, 200px);
+        }
+
+        .profile-image {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--primary);
+            box-shadow: 0 0 30px rgba(0, 212, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .profile-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 40px rgba(0, 212, 255, 0.5);
+        }
+
+        .hero-title {
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            font-weight: 800;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.2rem, 4vw, 1.8rem);
+            color: var(--light);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+
+        .checkmark {
+            background: #4CAF50;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+        }
+
+        .hero-description {
+            font-size: clamp(1rem, 3vw, 1.2rem);
+            color: var(--gray);
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+            animation: fadeInUp 1s ease 0.6s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+            animation: fadeInUp 1s ease 0.8s both;
+        }
+
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: var(--dark);
+            padding: clamp(0.8rem, 3vw, 1rem) clamp(2rem, 6vw, 3rem);
+            border: none;
+            border-radius: 50px;
+            font-size: clamp(1rem, 3vw, 1.1rem);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            width: 100%;
+            max-width: 280px;
+            justify-content: center;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary);
+            padding: clamp(0.8rem, 3vw, 1rem) clamp(2rem, 6vw, 3rem);
+            border: 2px solid var(--primary);
+            border-radius: 50px;
+            font-size: clamp(1rem, 3vw, 1.1rem);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            width: 100%;
+            max-width: 280px;
+            justify-content: center;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.3);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: var(--dark);
+            transform: translateY(-2px);
+        }
+
+        /* Updated section styling to match reference */
+        .section {
+            padding: clamp(3rem, 8vw, 5rem) 0;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            text-align: center;
+            margin-bottom: clamp(2rem, 6vw, 3rem);
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Updated about section to match reference exactly */
+        .about-content {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .about-title {
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            margin-bottom: 1rem;
+            color: var(--light);
+        }
+
+        .about-description {
+            font-size: clamp(1rem, 3vw, 1.1rem);
+            color: var(--gray);
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: clamp(1.5rem, 4vw, 2rem);
+            margin-top: 2rem;
+        }
+
+        .about-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 20px;
+            padding: clamp(1.5rem, 4vw, 2rem);
+            text-align: center;
+            transition: all 0.3s ease;
+            animation: fadeInUp 1s ease both;
+            animation-play-state: paused;
+        }
+
+        .about-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(0, 212, 255, 0.2);
+        }
+
+        .about-icon {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .about-card h3 {
+            font-size: clamp(1.2rem, 3vw, 1.4rem);
+            margin-bottom: 1rem;
+            color: var(--light);
+        }
+
+        .about-card p {
+            color: var(--gray);
+            line-height: 1.6;
+            font-size: clamp(0.9rem, 2.5vw, 1rem);
+        }
+
+        /* Updated partners section to match reference exactly */
+        .partners-container {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .partners-scroll {
+            display: flex;
+            gap: clamp(1rem, 3vw, 1.5rem);
+            overflow-x: auto;
+            padding: 1rem 0;
+            scroll-behavior: smooth;
+            scrollbar-width: thin;
+            scrollbar-color: var(--primary) transparent;
+        }
+
+        .partners-scroll::-webkit-scrollbar {
+            height: 6px;
+        }
+
+        .partners-scroll::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+        }
+
+        .partners-scroll::-webkit-scrollbar-thumb {
+            background: var(--gradient-primary);
+            border-radius: 3px;
+        }
+
+        .partner-card {
+            min-width: clamp(250px, 40vw, 300px);
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 20px;
+            padding: clamp(1.5rem, 4vw, 2rem);
+            text-align: center;
+            transition: all 0.3s ease;
+            animation: fadeInUp 1s ease both;
+            animation-play-state: paused;
+            flex-shrink: 0;
+        }
+
+        .partner-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(0, 212, 255, 0.2);
+        }
+
+        .partner-icon {
+            width: clamp(60px, 12vw, 80px);
+            height: clamp(60px, 12vw, 80px);
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            color: var(--dark);
+        }
+
+        .partner-card h3 {
+            font-size: clamp(1.1rem, 3vw, 1.3rem);
+            margin-bottom: 0.5rem;
+            color: var(--light);
+        }
+
+        .partner-card p {
+            color: var(--gray);
+            font-size: clamp(0.9rem, 2.5vw, 1rem);
+            line-height: 1.5;
+        }
+
+        /* Updated shop section to match reference exactly */
+        .shop-container {
+            position: relative;
+            overflow: visible;
+        }
+
+        .shop-scroll {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: clamp(1rem, 3vw, 2rem);
+            padding: 1rem 0;
+        }
+
+        .shop-card {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 20px;
+            padding: clamp(1.5rem, 4vw, 2rem);
+            text-align: center;
+            transition: all 0.3s ease;
+            animation: fadeInUp 1s ease both;
+            animation-play-state: paused;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .shop-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(0, 212, 255, 0.2);
+        }
+
+        /* Made shop icon responsive */
+        .shop-icon {
+            width: clamp(60px, 15vw, 80px);
+            height: clamp(60px, 15vw, 80px);
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: clamp(1.5rem, 6vw, 2rem);
+            color: var(--dark);
+        }
+
+        .shop-card h3 {
+            font-size: clamp(1.2rem, 3vw, 1.4rem);
+            margin-bottom: 1rem;
+            color: var(--light);
+        }
+
+        .shop-card p {
+            color: var(--gray);
+            font-size: clamp(0.9rem, 2.5vw, 1rem);
+            line-height: 1.5;
+            margin-bottom: 1rem;
+            flex-grow: 1;
+        }
+
+        .shop-price {
+            font-size: clamp(1.1rem, 3vw, 1.3rem);
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        /* Added modal styles for product details */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        .modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-content {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            border-radius: 20px;
+            padding: clamp(2rem, 5vw, 3rem);
+            max-width: clamp(350px, 90vw, 500px);
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+            animation: slideUp 0.3s ease;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            color: var(--light);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .modal-close:hover {
+            color: var(--primary);
+            transform: scale(1.1);
+        }
+
+        .modal-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+            color: var(--dark);
+        }
+
+        .modal-title {
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            color: var(--light);
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .modal-description {
+            color: var(--gray);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .modal-features {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-features li {
+            color: var(--gray);
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+        }
+
+        .modal-features li:before {
+            content: "✓";
+            color: var(--primary);
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        .modal-price {
+            font-size: clamp(1.3rem, 3.5vw, 1.5rem);
+            font-weight: 700;
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-btn {
+            background: var(--gradient-primary);
+            color: var(--dark);
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: block;
+            text-align: center;
+            width: 100%;
+        }
+
+        .modal-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 212, 255, 0.3);
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Updated shop button to trigger modal */
+        .view-detail-btn {
+            background: rgba(0, 212, 255, 0.2);
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            padding: clamp(0.6rem, 2vw, 0.7rem) clamp(1.2rem, 3vw, 1.5rem);
+            border-radius: 20px;
+            font-size: clamp(0.8rem, 2vw, 0.9rem);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 0.5rem;
+            display: block;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .view-detail-btn:hover {
+            background: var(--primary);
+            color: var(--dark);
+            transform: translateY(-2px);
+        }
+
+        .shop-btn {
+            background: var(--gradient-primary);
+            color: var(--dark);
+            padding: clamp(0.7rem, 2.5vw, 0.8rem) clamp(1.5rem, 4vw, 2rem);
+            border: none;
+            border-radius: 25px;
+            font-size: clamp(0.9rem, 2.5vw, 1rem);
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .shop-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 212, 255, 0.3);
+        }
+
+        /* Added channel button styling */
+        .channel-btn-container {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .channel-btn {
+            background: transparent;
+            color: var(--primary);
+            padding: clamp(0.8rem, 3vw, 1rem) clamp(2rem, 6vw, 3rem);
+            border: 2px solid var(--primary);
+            border-radius: 50px;
+            font-size: clamp(1rem, 3vw, 1.1rem);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .channel-btn:hover {
+            background: var(--primary);
+            color: var(--dark);
+            transform: translateY(-2px);
+        }
+
+        /* Updated payment section to remove bank option */
+        .payment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: clamp(1.5rem, 4vw, 2rem);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .payment-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 20px;
+            padding: clamp(1.5rem, 4vw, 2rem);
+            text-align: center;
+            transition: all 0.3s ease;
+            animation: fadeInUp 1s ease both;
+            animation-play-state: paused;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .payment-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(0, 212, 255, 0.2);
+        }
+
+        .payment-action {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--primary);
+            color: var(--dark);
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+
+        .payment-action:hover {
+            transform: scale(1.1);
+            box-shadow: 0 5px 15px rgba(0, 212, 255, 0.4);
+        }
+
+        .payment-number {
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+            color: var(--primary);
+            margin-top: 0.5rem;
+            padding: 0.5rem;
+            background: rgba(0, 212, 255, 0.1);
+            border-radius: 8px;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+        }
+
+        /* Updated social section styling */
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: clamp(1.5rem, 4vw, 2rem);
+        }
+
+        .social-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 20px;
+            padding: clamp(1.5rem, 4vw, 2rem);
+            text-align: center;
+            transition: all 0.3s ease;
+            animation: fadeInUp 1s ease both;
+            animation-play-state: paused;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+        }
+
+        .social-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(0, 212, 255, 0.2);
+        }
+
+        .social-icon {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .social-card h3 {
+            font-size: clamp(1.1rem, 3vw, 1.3rem);
+            margin-bottom: 0.5rem;
+            color: var(--light);
+        }
+
+        .social-card p {
+            color: var(--gray);
+            font-size: clamp(0.9rem, 2.5vw, 1rem);
+        }
+
+        /* Added animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Added responsive breakpoints */
+        @media (max-width: 768px) {
+            .hero-buttons {
+                width: 100%;
+                max-width: 300px;
+                margin: 0 auto;
+            }
+            
+            .partners-scroll,
+            .shop-scroll {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            
+            .nav-menu {
+                padding: 0 0.5rem;
+            }
+            
+            .nav-link {
+                min-width: 50px;
+                font-size: 0.7rem;
+            }
+            
+            .nav-link i {
+                font-size: 1.1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-buttons {
+                gap: 0.8rem;
+            }
+            
+            .section {
+                padding: 2rem 0;
+            }
+            
+            .about-grid,
+            .payment-grid,
+            .social-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Added loading screen styles */
+        .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #0A0A0A 0%, #1A1A2E 50%, #16213E 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 10000;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+
+        .loading-screen.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loading-logo {
+            width: clamp(100px, 20vw, 150px);
+            height: clamp(100px, 20vw, 150px);
+            border-radius: 50%;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            color: var(--dark);
+            margin-bottom: 2rem;
+            animation: pulse 2s infinite;
+        }
+
+        .loading-text {
+            font-size: clamp(1.5rem, 5vw, 2.5rem);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .loading-subtitle {
+            font-size: clamp(1rem, 3vw, 1.2rem);
+            color: var(--gray);
+            margin-bottom: 2rem;
+        }
+
+        /* Added loading bar above skip intro */
+        .loading-bar {
+            width: clamp(200px, 60vw, 300px);
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+
+        .loading-progress {
+            height: 100%;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+            animation: loadingProgress 3s ease-in-out infinite;
+        }
+
+        @keyframes loadingProgress {
+            0% { width: 0%; }
+            50% { width: 70%; }
+            100% { width: 100%; }
+        }
+
+        .skip-intro {
+            padding: clamp(0.6rem, 2vw, 0.8rem) clamp(1.5rem, 4vw, 2rem);
+            background: rgba(0, 212, 255, 0.1);
+            border: 1px solid var(--primary);
+            border-radius: 50px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: clamp(0.9rem, 2.5vw, 1rem);
+            transition: all 0.3s ease;
+        }
+
+        .skip-intro:hover {
+            background: var(--primary);
+            color: var(--dark);
+            transform: translateY(-2px);
+        }
+
+        /* Added toast notification styles */
+        .toast {
+            position: fixed;
+            bottom: 100px;
+            right: 20px;
+            background: var(--gradient-primary);
+            color: var(--dark);
+            padding: 1rem 1.5rem;
+            border-radius: 10px;
+            font-weight: 500;
+            transform: translateX(400px);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+        }
+
+        .toast.show {
+            transform: translateX(0);
+        }
+
+        /* Added particle effects styling */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 50%;
+            opacity: 0.6;
+            animation: float 6s infinite linear;
+        }
+
+        .particle:nth-child(2n) {
+            background: var(--accent);
+            animation-duration: 8s;
+            width: 3px;
+            height: 3px;
+        }
+
+        .particle:nth-child(3n) {
+            background: var(--secondary);
+            animation-duration: 10s;
+            width: 2px;
+            height: 2px;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .floating-shapes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .floating-shape {
+            position: absolute;
+            border-radius: 50%;
+            background: linear-gradient(45deg, rgba(0, 212, 255, 0.1), rgba(102, 229, 255, 0.1));
+            animation: floatShape 15s infinite ease-in-out;
+        }
+
+        .floating-shape:nth-child(1) {
+            width: 80px;
+            height: 80px;
+            top: 20%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .floating-shape:nth-child(2) {
+            width: 60px;
+            height: 60px;
+            top: 60%;
+            right: 15%;
+            animation-delay: 5s;
+        }
+
+        .floating-shape:nth-child(3) {
+            width: 100px;
+            height: 100px;
+            bottom: 30%;
+            left: 20%;
+            animation-delay: 10s;
+        }
+
+        @keyframes floatShape {
+            0%, 100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+            33% {
+                transform: translateY(-30px) rotate(120deg);
+            }
+            66% {
+                transform: translateY(20px) rotate(240deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Updated loading screen with responsive icon and loading bar -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-logo">
+            <i class="fas fa-code"></i>
+        </div>
+        <div class="loading-text">Evilcyt - Syntax</div>
+        <div class="loading-subtitle">Digital Visionary</div>
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+        <a href="#" class="skip-intro" onclick="skipIntro()">Skip Intro</a>
+    </div>
+
+    <!-- Added particle effects container -->
+    <div class="particles" id="particles"></div>
+    <div class="floating-shapes">
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+    </div>
+
+    <!-- Updated navigation structure to match reference -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">
+                    <i class="fas fa-home"></i>
+                    Home
+                </a></li>
+                <li><a href="#about" class="nav-link">
+                    <i class="fas fa-user"></i>
+                    About
+                </a></li>
+                <li><a href="#partners" class="nav-link">
+                    <i class="fas fa-users"></i>
+                    Partners
+                </a></li>
+                <li><a href="#shop" class="nav-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    Shop
+                </a></li>
+                <li><a href="#payment" class="nav-link">
+                    <i class="fas fa-credit-card"></i>
+                    Payment
+                </a></li>
+                <li><a href="#social" class="nav-link">
+                    <i class="fas fa-share-alt"></i>
+                    Social
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Updated hero section to match reference exactly -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="profile-image-container">
+                    <img src="https://files.catbox.moe/1wxxnn.jpg" alt="Evilcyt Profile" class="profile-image">
+                </div>
+
+                <h1 class="hero-title">Evilcyt - Syntax</h1>
+                <h2 class="hero-subtitle">
+                    Digital Visionary
+                    <span class="checkmark">
+                        <i class="fas fa-check"></i>
+                    </span>
+                </h2>
+                
+                <p class="hero-description">
+                    create technology easily through a sophisticated and innovative programming language
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#shop" class="btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Explore Products
+                    </a>
+                    <a href="#partners" class="btn-secondary">
+                        <i class="fas fa-users"></i>
+                        Our Network
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updated about section to match reference -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About The Visionary</h2>
+            <div class="about-content">
+                <p class="about-description">
+                    Evilcyt: A good programmer isn't just skilled at writing code, but also at understanding problems and creating effective solutions. They master programming fundamentals and algorithms, and are able to write clean, structured, and easy-to-understand code.
+                </p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="fas fa-comments about-icon"></i>
+                    <h3>Program Discussion</h3>
+                    <p>Combining deep technical knowledge with modern development practices to deliver software that's fast, secure, and built to grow.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-lightbulb about-icon"></i>
+                    <h3>Innovation Vision</h3>
+                    <p>Driving innovation by tackling digital challenges with inventive solutions and a future-focused mindset.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-shield-alt about-icon"></i>
+                    <h3>Elite Security</h3>
+                    <p>Implementing cutting-edge security protocols to protect digital assets and ensure uncompromised performance.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-tachometer-alt about-icon"></i>
+                    <h3>Performance Excellence</h3>
+                    <p>Optimizing every aspect of digital solutions to deliver lightning-fast performance and exceptional user experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updated partners section to match reference exactly -->
+    <section id="partners" class="section">
+        <div class="container">
+            <h2 class="section-title">Elite Partnership Network</h2>
+            <div class="partners-container">
+                <div class="partners-scroll">
+                    <div class="partner-card">
+                        <div class="partner-icon">M</div>
+                        <h3>@MaulAccountReal</h3>
+                        <p>Private Vip</p>
+                    </div>
+                    <div class="partner-card">
+                        <div class="partner-icon">X</div>
+                        <h3>@xenzuzuzu</h3>
+                        <p>Partner Platinum</p>
+                    </div>
+                    <div class="partner-card">
+                        <div class="partner-icon">D</div>
+                        <h3>@DenCrasher</h3>
+                        <p>Partner Vip</p>
+                    </div>
+                    <div class="partner-card">
+                        <div class="partner-icon">D</div>
+                        <h3>@dimzganteng999</h3>
+                        <p>Partner Vip</p>
+                    </div>
+                    <div class="partner-card">
+                        <div class="partner-icon">Z</div>
+                        <h3>@zanncapucinoasasino</h3>
+                        <p>Partner Vip</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updated shop section to match reference exactly -->
+    <section id="shop" class="section">
+        <div class="container">
+            <h2 class="section-title">Digital Shopp</h2>
+            <div class="shop-container">
+                <div class="shop-scroll">
+                    <div class="shop-card">
+                        <div class="shop-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>TREDICT INVICTUS</h3>
+                        <p>Tredict Invictus Adalah Suatu Program Bug Whatsapp Bisa Berupa Via Telegram / Via Aplikasi.</p>
+                        <div class="shop-price">Benefit? Pv</div>
+                        <!-- Added view detail button -->
+                        <button class="view-detail-btn" onclick="openModal('athena')">View Detail</button>
+                        <a href="https://t.me/Aboutvils" class="shop-btn">Order Now</a>
+                    </div>
+                    <div class="shop-card">
+                        <div class="shop-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>GOD OF WAR</h3>
+                        <p>GOD OF WAR Adalah Suatu Program Bug Whatsap Yang Dijalankan Via Telegram</p>
+                        <div class="shop-price">Benefit? Pv</div>
+                        <!-- Added view detail button -->
+                        <button class="view-detail-btn" onclick="openModal('encrypt')">View Detail</button>
+                        <a href="https://t.me/Aboutvils" class="shop-btn">Order Now</a>
+                    </div>
+                    <div class="shop-card">
+                        <div class="shop-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>APK BUG WA SHIROYX</h3>
+                        <p>APK BUG WA SHIROYX Adalah Suatu Program Bug Whatsapp Yang Dijalankan Via Aplikasi.</p>
+                        <div class="shop-price">Benefit? Pv</div>
+                        <!-- Added view detail button -->
+                        <button class="view-detail-btn" onclick="openModal('whatsapp')">View Detail</button>
+                        <a href="https://t.me/Aboutvils" class="shop-btn">Order Now</a>
+                    </div>
+                    <div class="shop-card">
+                        <div class="shop-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3>Website Development</h3>
+                        <p>Full Stack - Professional web development with responsive design</p>
+                        <div class="shop-price">From Rp200k</div>
+                        <!-- Added view detail button -->
+                        <button class="view-detail-btn" onclick="openModal('website')">View Detail</button>
+                        <a href="https://t.me/Aboutvils" class="shop-btn">Order Website</a>
+                    </div>
+                </div>
+            </div>
+            <div class="channel-btn-container">
+                <a href="https://t.me/allaboutvils" class="channel-btn">
+                    <i class="fas fa-arrow-right"></i>
+                    Go to Channel Telegram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updated payment section to remove bank option -->
+    <section id="payment" class="section">
+        <div class="container">
+            <h2 class="section-title">Payment Methods</h2>
+            <div class="payment-grid">
+                <!-- Added copy functionality for DANA -->
+                <div class="payment-card" onclick="copyDana()">
+                    <button class="payment-action" title="Copy DANA Number">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                    <div class="payment-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3>DANA</h3>
+                    <p>Digital wallet payment</p>
+                    <div class="payment-number">08977203694</div>
+                </div>
+                <!-- Added download functionality for QRIS -->
+                <div class="payment-card" onclick="downloadQris()">
+                    <button class="payment-action" title="Download QRIS">
+                        <i class="fas fa-download"></i>
+                    </button>
+                    <div class="payment-icon">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    <h3>QRIS</h3>
+                    <p>Universal QR payment</p>
+                    <div class="payment-number">Support all E-Wallets</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updated social section with clickable links, removed Instagram -->
+    <section id="social" class="section">
+        <div class="container">
+            <h2 class="section-title">Connect With Us</h2>
+            <div class="social-grid">
+                <a href="https://t.me/Aboutvils" target="_blank" class="social-card">
+                    <i class="fab fa-telegram social-icon"></i>
+                    <h3>Telegram</h3>
+                    <p>Direct communication - Owner: @Aboutvils</p>
+                </a>
+                <a href="https://whatsapp.com/channel/0029VbAyVljCHDygzYGRPn0L" target="_blank" class="social-card">
+                    <i class="fab fa-whatsapp social-icon"></i>
+                    <h3>Channel WhatsApp</h3>
+                    <p>Instant messaging - 24/7 Support</p>
+                </a>
+                <a href="https://youtube.com/@evil_developer" target="_blank" class="social-card">
+                    <i class="fab fa-youtube social-icon"></i>
+                    <h3>YouTube</h3>
+                    <p>Video tutorials & demos</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added product detail modals -->
+    <div id="athena-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('athena')">&times;</button>
+            <div class="modal-icon">
+                <i class="fas fa-code"></i>
+            </div>
+            <h3 class="modal-title">TREDICT INVICTUS</h3>
+            <p class="modal-description">Tredict Invictus Adalah Suatu Program Bug Whatsapp Bisa Berupa Via Telegram / Via Aplikasi.</p>
+            <ul class="modal-features">
+                <li>TREDICT 70K (FREE UP 3X)</li>
+                <li>TREDICT 100K (FULL UP PERMA)</li>
+                <li>RESELLER 130K (PERMANENT)</li>
+                <li>PARTNER 170K (PERMANENT)</li>
+                <li>MODERATOR 200K (PERMANENT)</li>
+                <li>CEO 250K (PERMANENT)</li>
+                <li>OWNER 300K (PERMANENT)</li>
+            </ul>
+            <div class="modal-price">Benefit? Pv</div>
+            <a href="https://t.me/Aboutvils" class="modal-btn">Order Now</a>
+        </div>
+    </div>
+
+    <div id="encrypt-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('encrypt')">&times;</button>
+            <div class="modal-icon">
+                <i class="fas fa-robot"></i>
+            </div>
+            <h3 class="modal-title">GOD OF WAR</h3>
+            <p class="modal-description">GOD OF WAR Adalah Suatu Program Bug Whatsap Yang Dijalankan Via Telegram</p>
+            <ul class="modal-features">
+                <li>SCRIPT 25K (NO-UPDATE)</li>
+                <li>SCRIPT 40K (FREE-UPDATE-3X)</li>
+                <li>SCRIPT 65K (FULL-UPDATE)</li>
+                <li>RESELLER 70K (PERMA)</li>
+                <li>PARTNER 100K (PERMA)</li>
+                <li>OWNER 120K (PERMA)</li>
+            </ul>
+            <div class="modal-price">Benefit? Pv</div>
+            <a href="https://t.me/Aboutvils" class="modal-btn">Order Now</a>
+        </div>
+    </div>
+
+    <div id="whatsapp-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('whatsapp')">&times;</button>
+            <div class="modal-icon">
+                <i class="fas fa-robot"></i>
+            </div>
+            <h3 class="modal-title">APK BUG WA SHIROXY</h3>
+            <p class="modal-description"></p>
+            <ul class="modal-features">
+                <li>Akses Apk 35K (1 BULAN)</li>
+                <li>Akses Apk 80K (PERMA)</li>
+                <li>Akses Reseller 90K (1 BULAN)</li>
+                <li>Akses Reseller 120K (PERMA)</li>
+                <li>Akses Owner 100K (1 BULAN)</li>
+                <li>Akses Owner 200K (PERMA)</li>
+            </ul>
+            <div class="modal-price">Benefit? Pv</div>
+            <a href="https://t.me/Aboutvils" class="modal-btn">Order Now</a>
+        </div>
+    </div>
+
+    <div id="website-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('website')">&times;</button>
+            <div class="modal-icon">
+                <i class="fas fa-globe"></i>
+            </div>
+            <h3 class="modal-title">Website Development</h3>
+            <p class="modal-description">Professional full-stack web development services with responsive design and modern technologies.</p>
+            <ul class="modal-features">
+                <li>Responsive design</li>
+                <li>Modern frameworks</li>
+                <li>SEO optimization</li>
+                <li>Database integration</li>
+                <li>Admin panel</li>
+                <li>Maintenance support</li>
+            </ul>
+            <div class="modal-price">From Rp200k</div>
+            <a href="https://t.me/Aboutvils" class="modal-btn">Order Now</a>
+        </div>
+    </div>
+
+    <!-- Added toast notification -->
+    <div class="toast" id="toast"></div>
+
+    <script>
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = window.innerWidth < 768 ? 30 : 50;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 6 + 's';
+                particle.style.animationDuration = (Math.random() * 4 + 6) + 's';
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        window.addEventListener('load', function() {
+            createParticles();
+            setTimeout(() => {
+                document.getElementById('loadingScreen').classList.add('hidden');
+            }, 2000);
+        });
+
+        function skipIntro() {
+            document.getElementById('loadingScreen').classList.add('hidden');
+        }
+
+        function copyDana() {
+            const danaNumber = '08977203694';
+            navigator.clipboard.writeText(danaNumber).then(() => {
+                showToast('DANA number copied to clipboard!');
+            }).catch(() => {
+                showToast('Failed to copy DANA number');
+            });
+        }
+
+        function downloadQris() {
+            const qrisUrl = 'https://files.catbox.moe/mjpmt5.jpg';
+            const link = document.createElement('a');
+            link.href = qrisUrl;
+            link.download = 'QRIS-Evilcyt.png';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast('QRIS image downloaded!');
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelectorAll('.nav-link').forEach(link => {
+                    link.classList.remove('active');
+                });
+                
+                this.classList.add('active');
+                
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationPlayState = 'running';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.about-card, .partner-card, .shop-card, .payment-card, .social-card').forEach(el => {
+            observer.observe(el);
+        });
+
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        const observerOptionsBottom = {
+            root: null,
+            rootMargin: '-50% 0px -50% 0px',
+            threshold: 0
+        };
+
+        const observerBottom = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${id}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }, observerOptionsBottom);
+
+        sections.forEach(section => {
+            observerBottom.observe(section);
+        });
+
+        function openModal(productId) {
+            const modal = document.getElementById(productId + '-modal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(productId) {
+            const modal = document.getElementById(productId + '-modal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+    </script>
+</body>
+</html>
